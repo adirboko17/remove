@@ -1,3 +1,4 @@
+import BundleOffers from "./BundleOffers";
 export default function QuickPurchase() {
   return (
     <section
@@ -8,119 +9,7 @@ export default function QuickPurchase() {
       <div className={"copy"} id={"quick55"}>
         <h2>{"איזו חבילה מתאימה לך?"}</h2>
         <div id={"fitNote34Top"} role={"status"} hidden />
-        <div className={"offers"}>
-          <button data-action="event5" aria-pressed={"true"}>
-            <span className={"pack7"} aria-hidden={"true"}>
-              <svg viewBox={"0 0 260 240"}>
-                <use
-                  href={"#unit7"}
-                  transform={
-                    "translate(87 130) rotate(-103) scale(0.44 0.44) translate(-250 -140)"
-                  }
-                />
-                <use
-                  href={"#unit7"}
-                  transform={
-                    "translate(174 115) rotate(-78) scale(0.44 -0.44) translate(-250 -140)"
-                  }
-                />
-              </svg>
-            </span>
-            <strong>{"זוג אחד"}</strong>
-            <b>{"179 ₪"}</b>
-            <small>
-              <bdi className={"unit38"}>{"179 ₪ לזוג"}</bdi>
-              {"לנעליים האהובות עליך"}
-            </small>
-          </button>
-          <button data-action="event6" aria-pressed={"false"}>
-            <span className={"pack7"} aria-hidden={"true"}>
-              <svg viewBox={"0 0 260 240"}>
-                <use
-                  href={"#unit7"}
-                  transform={
-                    "translate(44 114) rotate(-101) scale(0.365 0.365) translate(-250 -140)"
-                  }
-                />
-                <use
-                  href={"#unit7"}
-                  transform={
-                    "translate(101 98) rotate(-85) scale(0.365 -0.365) translate(-250 -140)"
-                  }
-                />
-                <use
-                  href={"#unit7"}
-                  transform={
-                    "translate(161 142) rotate(-98) scale(0.365 0.365) translate(-250 -140)"
-                  }
-                />
-                <use
-                  href={"#unit7"}
-                  transform={
-                    "translate(216 127) rotate(-81) scale(0.365 -0.365) translate(-250 -140)"
-                  }
-                />
-              </svg>
-            </span>
-            <span className={"popular8"}>{"★ הכי פופולרי"}</span>
-            <strong>{"שני זוגות"}</strong>
-            <b>{"299 ₪"}</b>
-            <small>
-              <bdi className={"unit38"}>{"149.50 ₪ לזוג"}</bdi>
-              {"זוג לעבודה וזוג להליכה"}
-            </small>
-            <mark>{"חיסכון של 59 ₪"}</mark>
-          </button>
-          <button data-action="event7" aria-pressed={"false"}>
-            <span className={"pack7"} aria-hidden={"true"}>
-              <svg viewBox={"0 0 260 240"}>
-                <use
-                  href={"#unit7"}
-                  transform={
-                    "translate(29 116) rotate(-99) scale(.36 0.36) translate(-250 -140)"
-                  }
-                />
-                <use
-                  href={"#unit7"}
-                  transform={
-                    "translate(65 102) rotate(-81) scale(.36 -0.36) translate(-250 -140)"
-                  }
-                />
-                <use
-                  href={"#unit7"}
-                  transform={
-                    "translate(111 138) rotate(-99) scale(.36 0.36) translate(-250 -140)"
-                  }
-                />
-                <use
-                  href={"#unit7"}
-                  transform={
-                    "translate(147 124) rotate(-81) scale(.36 -0.36) translate(-250 -140)"
-                  }
-                />
-                <use
-                  href={"#unit7"}
-                  transform={
-                    "translate(193 116) rotate(-99) scale(.36 0.36) translate(-250 -140)"
-                  }
-                />
-                <use
-                  href={"#unit7"}
-                  transform={
-                    "translate(229 102) rotate(-81) scale(.36 -0.36) translate(-250 -140)"
-                  }
-                />
-              </svg>
-            </span>
-            <strong>{"שלושה זוגות"}</strong>
-            <b>{"399 ₪"}</b>
-            <small>
-              <bdi className={"unit38"}>{"133 ₪ לזוג"}</bdi>
-              {"לשלושה זוגות נעליים או למשפחה"}
-            </small>
-            <mark>{"חיסכון של 138 ₪"}</mark>
-          </button>
-        </div>
+        <BundleOffers quick />
         <div className={"row"}>
           <b>{"בחירת מידה"}</b>
           <button className={"text"} data-action="event8">

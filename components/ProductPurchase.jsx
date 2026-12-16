@@ -1,3 +1,4 @@
+import BundleOffers from "./BundleOffers";
 export default function ProductPurchase() {
   return (
     <section className={"split product"} id={"pair"}>
@@ -9,36 +10,9 @@ export default function ProductPurchase() {
         />
       </div>
       <div className={"copy"} id={"bundle26"}>
-        <div id={"mini37"} role={"region"} aria-label={"ביקורות"}>
-          <div className={"strip37"} tabIndex={"0"}>
-            <div className={"quote37"}>
-              <div>
-                <span aria-label={"חמישה כוכבים"}>{"★★★★★"}</span>
-              </div>
-              <p>
-                {"״הוצאתי את הרפידה הישנה והסניקרס האהובות חזרו איתי לעבודה.״"}
-              </p>
-            </div>
-            <div className={"quote37"}>
-              <div>
-                <span aria-label={"חמישה כוכבים"}>{"★★★★★"}</span>
-              </div>
-              <p>{"״לקחתי שני זוגות כדי שלא אצטרך להעביר רפידות כל בוקר.״"}</p>
-            </div>
-            <div className={"quote37"}>
-              <div>
-                <span aria-label={"חמישה כוכבים"}>{"★★★★★"}</span>
-              </div>
-              <p>{"״מדדתי את הרפידה מהנעל בבית. ככה היה לי קל לבחור מידה.״"}</p>
-            </div>
-          </div>
-        </div>
         <span className={"eyebrow"}>{"08 / SHIFT 01"}</span>
-        <h2>
-          {"לאיזה זוג"}
-          <br />
-          {"מגיע שדרוג?"}
-        </h2>
+        <h2>נעלי עבודה בבוקר.<br /><mark>סניקרס בערב.</mark></h2>
+        <p className="bundleStory">זוכרים את ה״אבא, יוצאים לשחק?״ כשיש רפידות גם בסניקרס, נשאר רק לנעול אותן ולענות ״יאללה, בוא״.</p>
         <div id={"fitNote34"} role={"status"} hidden />
         <svg
           width={"0"}
@@ -64,119 +38,7 @@ export default function ProductPurchase() {
             </g>
           </defs>
         </svg>
-        <div className={"offers"}>
-          <button data-action="event21" aria-pressed={"true"}>
-            <span className={"pack7"} aria-hidden={"true"}>
-              <svg viewBox={"0 0 260 240"}>
-                <use
-                  href={"#unit7"}
-                  transform={
-                    "translate(87 130) rotate(-103) scale(0.44 0.44) translate(-250 -140)"
-                  }
-                />
-                <use
-                  href={"#unit7"}
-                  transform={
-                    "translate(174 115) rotate(-78) scale(0.44 -0.44) translate(-250 -140)"
-                  }
-                />
-              </svg>
-            </span>
-            <strong>{"זוג אחד"}</strong>
-            <b>{"179 ₪"}</b>
-            <small>
-              <bdi className={"unit38"}>{"179 ₪ לזוג"}</bdi>
-              {"לנעליים האהובות עליך"}
-            </small>
-          </button>
-          <button data-action="event22" aria-pressed={"false"}>
-            <span className={"pack7"} aria-hidden={"true"}>
-              <svg viewBox={"0 0 260 240"}>
-                <use
-                  href={"#unit7"}
-                  transform={
-                    "translate(44 114) rotate(-101) scale(0.365 0.365) translate(-250 -140)"
-                  }
-                />
-                <use
-                  href={"#unit7"}
-                  transform={
-                    "translate(101 98) rotate(-85) scale(0.365 -0.365) translate(-250 -140)"
-                  }
-                />
-                <use
-                  href={"#unit7"}
-                  transform={
-                    "translate(161 142) rotate(-98) scale(0.365 0.365) translate(-250 -140)"
-                  }
-                />
-                <use
-                  href={"#unit7"}
-                  transform={
-                    "translate(216 127) rotate(-81) scale(0.365 -0.365) translate(-250 -140)"
-                  }
-                />
-              </svg>
-            </span>
-            <span className={"popular8"}>{"★ הכי פופולרי"}</span>
-            <strong>{"שני זוגות"}</strong>
-            <b>{"299 ₪"}</b>
-            <small>
-              <bdi className={"unit38"}>{"149.50 ₪ לזוג"}</bdi>
-              {"זוג לעבודה וזוג להליכה"}
-            </small>
-            <mark>{"חיסכון של 59 ₪"}</mark>
-          </button>
-          <button data-action="event23" aria-pressed={"false"}>
-            <span className={"pack7"} aria-hidden={"true"}>
-              <svg viewBox={"0 0 260 240"}>
-                <use
-                  href={"#unit7"}
-                  transform={
-                    "translate(29 116) rotate(-99) scale(.36 0.36) translate(-250 -140)"
-                  }
-                />
-                <use
-                  href={"#unit7"}
-                  transform={
-                    "translate(65 102) rotate(-81) scale(.36 -0.36) translate(-250 -140)"
-                  }
-                />
-                <use
-                  href={"#unit7"}
-                  transform={
-                    "translate(111 138) rotate(-99) scale(.36 0.36) translate(-250 -140)"
-                  }
-                />
-                <use
-                  href={"#unit7"}
-                  transform={
-                    "translate(147 124) rotate(-81) scale(.36 -0.36) translate(-250 -140)"
-                  }
-                />
-                <use
-                  href={"#unit7"}
-                  transform={
-                    "translate(193 116) rotate(-99) scale(.36 0.36) translate(-250 -140)"
-                  }
-                />
-                <use
-                  href={"#unit7"}
-                  transform={
-                    "translate(229 102) rotate(-81) scale(.36 -0.36) translate(-250 -140)"
-                  }
-                />
-              </svg>
-            </span>
-            <strong>{"שלושה זוגות"}</strong>
-            <b>{"399 ₪"}</b>
-            <small>
-              <bdi className={"unit38"}>{"133 ₪ לזוג"}</bdi>
-              {"לשלושה זוגות נעליים או למשפחה"}
-            </small>
-            <mark>{"חיסכון של 138 ₪"}</mark>
-          </button>
-        </div>
+        <BundleOffers />
         <div className={"row"}>
           <b>{"בחירת מידה"}</b>
           <button className={"text"} data-action="event24">

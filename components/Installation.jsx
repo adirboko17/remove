@@ -2,7 +2,7 @@ export default function Installation() {
   return (
     <section className={"film editor"} id={"film"}>
       <div>
-        <span className={"tag"}>{"02 / QUICK FIT"}</span>
+        <span className={"tag"}>{"06 / QUICK FIT"}</span>
         <h2>
           {"אותה נעל."}
           <br />
@@ -10,7 +10,7 @@ export default function Installation() {
         </h2>
         <p>
           {
-            "אם הרפידה נשלפת, הוציאו אותה. החליקו את הרפידה החדשה פנימה מהקצה הרחב, הצמידו את העקב וודאו שאין קפלים."
+            "שלפו בעדינות מהעקב. הכניסו את הרפידה החדשה מהקצה הרחב ובדקו שהיא יושבת בלי קפלים."
           }
         </p>
       </div>

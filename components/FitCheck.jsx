@@ -2,7 +2,7 @@ export default function FitCheck() {
   return (
     <section className={"check"} id={"check"}>
       <div className={"intro"}>
-        <span className={"eyebrow"}>{"06 / FIT CHECK"}</span>
+        <span className={"eyebrow"}>{"SHIFT 01 / FIT"}</span>
         <div className={"art31"} aria-hidden={"true"}>
           <svg className={"duo14"} aria-hidden={"true"} viewBox={"0 0 260 240"}>
             <use
@@ -19,17 +19,15 @@ export default function FitCheck() {
             />
           </svg>
         </div>
-        <h2>
-          {"הנעליים שלך."}
-          <br />
-          <em>{"עוד קצת רכות."}</em>
-        </h2>
-        <p>
-          {
-            "איזה זוג היית רוצה לנעול גם מחר בבוקר? נבדוק יחד אם הרפידה מתאימה ואיזו מידה כדאי לנסות."
-          }
-        </p>
+        <h2>זה יתאים<br /><em>לנעל שלי?</em></h2>
+        <p>כל מה שצריך זה את הנעליים שלכם וסרגל. בסרטון נראה בדיוק איך למדוד.</p>
       </div>
+      <div className="fitPlan">
+        <ol>
+          <li>בודקים שהרפידה נשלפת</li>
+          <li>מוודאים שיש מקום לאצבעות</li>
+          <li>משווים את האורך לטבלת המידות</li>
+        </ol>
       <button
         className={"fitLaunch"}
         data-action="event18"
@@ -47,9 +45,11 @@ export default function FitCheck() {
             d={"M2 22L22 2L30 10L10 30Z M7 17l4 4m0-8l3 3m1-7l4 4m0-8l3 3"}
           />
         </svg>
-        {"בדיקת התאמה ומידה"}
+        {"לבדיקת הנעל והמידה"}
         <span>{"←"}</span>
       </button>
+        <p>אפשר לסמן את המידה המומלצת בחבילה ולשנות אותה בהמשך.</p>
+      </div>
     </section>
   );
 }

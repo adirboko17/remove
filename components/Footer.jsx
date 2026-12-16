@@ -1,6 +1,7 @@
 export default function Footer() {
   return (
-    <footer>
+    <footer className="storeFooter">
+      <div className="footerBrand">
       <svg
         xmlns={"http://www.w3.org/2000/svg"}
         viewBox={"0 0 656 235"}
@@ -10,11 +11,11 @@ export default function Footer() {
         aria-label={"RE:MOVE"}
       >
         <defs>
-          <clipPath id={"split"}>
+          <clipPath id={"footerSplit"}>
             <path d={"M0 0H656V115H0ZM0 119H656V235H0Z"} />
           </clipPath>
         </defs>
-        <g clipPath={"url(#split)"} fill={"#F6F3ED"} fillRule={"evenodd"}>
+        <g clipPath={"url(#footerSplit)"} fill={"#F6F3ED"} fillRule={"evenodd"}>
           <g transform={"translate(70 2) skewX(-16.7)"}>
             <path
               d={
@@ -46,6 +47,21 @@ export default function Footer() {
         </g>
       </svg>
       <a href={"#"}>{"חזרה למעלה ↑"}</a>
+      </div>
+      <div className="footerLinks">
+        <div><strong>לבחור רפידות</strong>
+          <a href="#bundle26">חבילות ומחירים</a>
+          <a href="#check">התאמה ומידה</a>
+          <a href="#film">איך מחליפים רפידה?</a>
+        </div>
+        <div><strong>שירות ועזרה</strong>
+          <a href="#delivery35">משלוחים</a>
+          <a href="#returns35">ניסיון והחזרות</a>
+          <a href="#service35">שירות לקוחות</a>
+          <a href="#faq">שאלות נפוצות</a>
+        </div>
+      </div>
+      <small dir="ltr">© RE:MOVE · SHIFT 01</small>
     </footer>
   );
 }

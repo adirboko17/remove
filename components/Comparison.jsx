@@ -2,16 +2,14 @@ export default function Comparison() {
   return (
     <section className={"rm6 compare6"} id={"compare"}>
       <div>
-        <span className={"tag"}>{"STEP BY STEP / 01"}</span>
+        <span className="tag">01 / SIDE BY SIDE</span>
         <h2>
-          {"אותה נעל."}
+          כבר יש לי רפידה.
           <br />
-          <em>{"מה השתנה בפנים?"}</em>
+          <em>מה שונה בזו?</em>
         </h2>
         <p>
-          {"למעלה רפידה שטוחה. למטה "}
-          <bdi>{"SHIFT 01"}</bdi>
-          {" עם קימור מתחת לקשת וריפוד בעקב ובקדמת כף הרגל."}
+          למעלה רפידה שטוחה. למטה <bdi>SHIFT 01</bdi> עם קימור בין שתי כריות הריכוך.
         </p>
       </div>
       <div className={"pair21"}>

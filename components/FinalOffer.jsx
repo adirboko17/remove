@@ -20,27 +20,17 @@ export default function FinalOffer() {
         <b dir={"ltr"}>{"RE:MOVE   /   01"}</b>
       </div>
       <div className={"end36"}>
-        <span className={"tag"}>{"18:42 / THE LONG WAY HOME"}</span>
-        <h2>
-          {"אז מה אומרים,"}
-          <br />
-          <em>{"נחזור דרך הים?"}</em>
-        </h2>
-        <p>
-          {
-            "יש ערבים שבהם כל מה שבא לך זה עוד סיבוב בטיילת. חבל לקצר אותם רק כי כבר מתחשק לך לחלוץ נעליים."
-          }
-        </p>
-        <p>
-          {"את הנעליים שאוהבים שומרים. מחליפים את הרפידה הנשלפת ב־"}
-          <bdi>{"SHIFT 01"}</bdi>
-          {" לתוספת ריכוך בעקב ובקדמת כף הרגל."}
-        </p>
-        <a id={"order36"} href={"#bundle26"}>
-          {"לבחירת חבילה · מ־179 ₪ "}
-          <span aria-hidden={"true"}>{"←"}</span>
+        <span className="tag" dir="ltr">19:12 / AFTER WORK</span>
+        <h2>למי בא לכם להגיד<br /><em>״יאללה, בוא״?</em></h2>
+        <p>לילד שמחכה עם הכדור? לחבר שכתב ״קפה?״</p>
+        <p>אחרי תשע שעות על הרגליים, כמה טוב לבקש עוד חמש דקות כי כיף לכם יחד.</p>
+        <p className="offer36">נסו את <bdi>SHIFT 01</bdi> בנעליים שאתם אוהבים. יש לכם 30 יום לגלות איך הריכוך בעקב ובקדמת כף הרגל מרגיש גם בסוף משמרת.</p>
+        <a id="order36" href="#bundle26">
+          <b id="offerLabel36">לבחירת חבילה · מ־179 ₪</b>
+          <span aria-hidden="true">←</span>
         </a>
-        <button data-action="event29">{"מתלבטים לגבי המידה? נבדוק יחד"}</button>
+        <a className="terms36" href="#trial32">30 יום מהמסירה · אפשר להחזיר אם לא גזרתם</a>
+        <button data-action="event29" aria-haspopup="dialog">עדיין מתלבטים במידה? נבדוק יחד</button>
       </div>
     </section>
   );

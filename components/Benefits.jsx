@@ -3,36 +3,36 @@ export default function Benefits() {
     <div className={"run51"}>
       <div className={"belt51"}>
         <div className={"group51"}>
-          <span>{"יום שלם על הרגליים?"}</span>
+          <span>{"המשמרת נגמרה. הערב מתחיל."}</span>
           <span>{"ריכוך בעקב בכל צעד"}</span>
           <span>{"תמיכה בקשת כף הרגל"}</span>
-          <span>{"ריפוד גם מתחת לכריות כף הרגל"}</span>
+          <span>{"עוד סיבוב עם חברים"}</span>
           <span>{"אותן נעליים, רפידות חדשות"}</span>
-          <span>{"התאמה לאורך הנעל בגזירה"}</span>
+          <span>{"עוד משחק עם הילדים"}</span>
         </div>
         <div className={"group51"} aria-hidden={"true"}>
-          <span>{"יום שלם על הרגליים?"}</span>
+          <span>{"המשמרת נגמרה. הערב מתחיל."}</span>
           <span>{"ריכוך בעקב בכל צעד"}</span>
           <span>{"תמיכה בקשת כף הרגל"}</span>
-          <span>{"ריפוד גם מתחת לכריות כף הרגל"}</span>
+          <span>{"עוד סיבוב עם חברים"}</span>
           <span>{"אותן נעליים, רפידות חדשות"}</span>
-          <span>{"התאמה לאורך הנעל בגזירה"}</span>
+          <span>{"עוד משחק עם הילדים"}</span>
         </div>
         <div className={"group51"} aria-hidden={"true"}>
-          <span>{"יום שלם על הרגליים?"}</span>
+          <span>{"המשמרת נגמרה. הערב מתחיל."}</span>
           <span>{"ריכוך בעקב בכל צעד"}</span>
           <span>{"תמיכה בקשת כף הרגל"}</span>
-          <span>{"ריפוד גם מתחת לכריות כף הרגל"}</span>
+          <span>{"עוד סיבוב עם חברים"}</span>
           <span>{"אותן נעליים, רפידות חדשות"}</span>
-          <span>{"התאמה לאורך הנעל בגזירה"}</span>
+          <span>{"עוד משחק עם הילדים"}</span>
         </div>
         <div className={"group51"} aria-hidden={"true"}>
-          <span>{"יום שלם על הרגליים?"}</span>
+          <span>{"המשמרת נגמרה. הערב מתחיל."}</span>
           <span>{"ריכוך בעקב בכל צעד"}</span>
           <span>{"תמיכה בקשת כף הרגל"}</span>
-          <span>{"ריפוד גם מתחת לכריות כף הרגל"}</span>
+          <span>{"עוד סיבוב עם חברים"}</span>
           <span>{"אותן נעליים, רפידות חדשות"}</span>
-          <span>{"התאמה לאורך הנעל בגזירה"}</span>
+          <span>{"עוד משחק עם הילדים"}</span>
         </div>
       </div>
     </div>

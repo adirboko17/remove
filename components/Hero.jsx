@@ -1,47 +1,23 @@
+import { ReviewStrip } from "./Reviews";
 export default function Hero() {
   return (
     <section className={"hero"}>
       <div className={"copy"}>
         <div className={"eyebrow"}>{"RE:MOVE   /   SHIFT 01"}</div>
-        <div id={"mini37Top"} role={"region"} aria-label={"ביקורות"}>
-          <div className={"strip37"} tabIndex={"0"}>
-            <div className={"quote37"}>
-              <div>
-                <span aria-label={"חמישה כוכבים"}>{"★★★★★"}</span>
-              </div>
-              <p>
-                {"״הוצאתי את הרפידה הישנה והסניקרס האהובות חזרו איתי לעבודה.״"}
-              </p>
-            </div>
-            <div className={"quote37"}>
-              <div>
-                <span aria-label={"חמישה כוכבים"}>{"★★★★★"}</span>
-              </div>
-              <p>{"״לקחתי שני זוגות כדי שלא אצטרך להעביר רפידות כל בוקר.״"}</p>
-            </div>
-            <div className={"quote37"}>
-              <div>
-                <span aria-label={"חמישה כוכבים"}>{"★★★★★"}</span>
-              </div>
-              <p>{"״מדדתי את הרפידה מהנעל בבית. ככה היה לי קל לבחור מידה.״"}</p>
-            </div>
-          </div>
-        </div>
         <h1>
           {"אולי בכלל לא צריך "}
           <br />
           <em>{"להחליף נעליים?"}</em>
         </h1>
-        <p>
-          {
-            "הזוג האהוב עדיין נראה מצוין, אבל בסוף היום כבר מתחשק לך לחלוץ אותו?"
-          }
-          <span className={"answer51"}>
-            {
-              "אם הרפידה נשלפת, אפשר להחליף רק אותה ולהוסיף ריכוך בעקב ובקדמת כף הרגל."
-            }
-          </span>
-        </p>
+        <p className="heroIntro">בבוקר הנעליים נוחות, אבל בסוף המשמרת רק בא לך לחלוץ אותן? שווה לבדוק מה יש בפנים.</p>
+        <p className="heroProduct"><bdi>SHIFT 01</bdi> מחליפה את הרפידה הנשלפת בנעליים שלך ומוסיפה ריכוך בעקב ובקדמת כף הרגל.</p>
+        <strong className="heroPromise">כי גם אחרי העבודה יש לך חיים.</strong>
+        <ul className="heroPoints">
+          <li><svg viewBox="0 0 28 28"><ellipse cx="14" cy="8" rx="8" ry="5"/><circle cx="14" cy="21" r="4"/></svg>ריכוך בשתי נקודות</li>
+          <li><svg viewBox="0 0 28 28"><path d="M2 19C10 19 7 8 15 8S20 19 26 19M14 24V14m-4 4 4-4 4 4"/></svg>תמיכה בקשת</li>
+          <li><svg viewBox="0 0 28 28"><path d="M14 2 4 6v7q0 8 10 13 10-5 10-13V6Z M9 13l4 4 6-7"/></svg>30 ימי ניסיון</li>
+        </ul>
+        <ReviewStrip id="mini37Top" />
         <div className={"ctarow"} hidden>
           <a className={"cta pick14"} href={"#bundle26"}>
             <svg
