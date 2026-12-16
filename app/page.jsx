@@ -29,14 +29,18 @@ export default function Home() {
       <SizePicker />
       <Navigation />
       <main>
-        <Hero />
-        <QuickPurchase />
+        <div className="storefront">
+          <Hero />
+          <QuickPurchase />
+        </div>
         <Benefits />
         <EveningWalk />
         <DayStories />
-        <Comparison />
-        <Installation />
-        <FootAnatomy />
+        <div className="demonstrations">
+          <Comparison />
+          <Installation />
+          <FootAnatomy />
+        </div>
         <CushionZones />
         <Reviews />
         <PreviousInsoles />

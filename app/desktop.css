@@ -1,0 +1,136 @@
+/* Wide layout only. Mobile keeps the original section order. */
+.storefront, .demonstrations { display: contents; }
+@media (min-width: 851px) {
+  :root { --gutter: max(5vw, (100vw - 1340px)/2); --section-space: clamp(54px,5vw,82px); }
+  body > nav, body > footer { padding-inline: var(--gutter); }
+  body > nav { height: 70px; }
+  .storefront {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+    grid-template-rows: auto 1fr;
+    gap: 22px clamp(30px, 5vw, 82px);
+    padding: clamp(28px,3vw,48px) var(--gutter);
+    background: #101010;
+  }
+  .storefront .hero { display: contents; }
+  .storefront .hero .visual {
+    grid-area:1 / 2 / 3 / 3;
+    width:100%;
+    max-width: min(700px, 77vh);
+    justify-self:center;
+    align-self:start;
+    position:sticky;
+    top:24px;
+  }
+  .hero .track10 { border-radius:18px; }
+  .hero .nav10 { padding:16px 0 0; }
+  .storefront .hero .copy { grid-area:1 / 1; gap:15px; width:100%; padding:0; min-width:0; }
+  .storefront .hero .copy h1 { font-size:clamp(38px,3.8vw,60px); line-height:1.03; margin:0; }
+  .storefront .hero .copy p { font-size:clamp(16px,1.25vw,19px); max-width:100%; line-height:1.42; margin:0; text-wrap:pretty; }
+  .storefront .hero .copy .answer51{display:inline; margin:0}
+  .storefront .answer51:before{content:" "}
+  .storefront #mini37Top {display:none}
+  .storefront #pairTop.product {grid-area:2 / 1; color:#f6f3ed; background:none; padding:0; min-width:0;}
+  #quick55.copy {gap:10px; margin:0;}
+  #quick55 h2 {font-size:19px;letter-spacing:-.35px;margin-bottom:10px}
+  #quick55 .offers {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0 0 7px}
+  #quick55 .offers button {
+    display:flex; flex-direction:column; gap:4px; align-items:center; justify-content:flex-start;
+    position:relative; width:100%; margin:0; padding:13px 3px 10px;
+    border:1px solid #484846; background:#232322; color:#fffefa; box-shadow:none; border-radius:14px;
+  }
+  #quick55 .offers button:hover {border-color:#fffefa;}
+  #quick55 .offers button[aria-pressed=true]{background:#f6f3ed;color:#111;border-color:var(--volt);box-shadow:0 0 0 2px var(--volt)}
+  #quick55 .offers .pack7{width:clamp(56px,4.7vw,76px); flex:none}
+  #quick55 .offers strong,#quick55 .offers b {align-self:center; font-size:16px;line-height:1.1}
+  #quick55 .offers strong:before{display:none}
+  #quick55 .offers b {font-size:21px;}
+  #quick55 .offers small {font-size:0;line-height:1}
+  #quick55 .offers .unit38 {font-size:13px; color:inherit; background:none; margin:0;}
+  #quick55 .offers small{width:100%;text-align:center;align-self:center;color:inherit}
+  #quick55 .offers small .unit38{margin-inline:auto;line-height:1.2}
+  #quick55 .offers mark{display:none}
+  #quick55 .offers button:focus-visible{outline:2px solid white;outline-offset:4px}
+  .hero .nav10 >button{width:38px;flex:none;background:#242424;border-radius:50%;height:38px}
+  .hero .nav10 >button:hover{background:#3b3b38}
+  .hero #mini10 button{width:clamp(39px,5vw,60px)}
+  .hero .nav10, .hero #mini10{gap:clamp(4px,.6vw,10px)}
+  #quick55 .offers .popular8{z-index:1}
+  #quick55 .offers button:after{position:absolute;content:"";top:9px;right:9px;width:12px;height:12px;border-radius:50%;border:1px solid #888}
+  #quick55 .offers button[aria-pressed=true]:after{background:#111;box-shadow:inset 0 0 0 3px var(--volt);border-color:#111}
+  #insideShoe .bridge28{align-self:start}
+  main #insideShoe{row-gap:24px}
+  .demonstrations #film .fit13{border-radius:16px}
+  .demonstrations section > div:first-child{min-height:0;width:100%}
+  #pair .offers button:first-child small{align-self:start}
+  #pair .photo .strip37{padding-bottom:10px}
+  #pair .photo .strip37 .quote37{scroll-snap-align:start}
+  #pair .photo .strip37 .quote37 p{font-size:16px}
+  .storefront #quick55 .row button:hover{color:var(--volt)}
+  #quick55 .popular8{left:50%;transform:translateX(-50%);font-size:12px;padding:5px 9px;white-space:nowrap;background:var(--volt);color:#111}
+  #quick55 .row {font-size:17px}
+  #quick55 .text {color:inherit;font-size:15px}
+  #quick55 #hintTop{font-size:14px;color:#c2c2bd;min-height:0;}
+  #quick55 #mode11Top{background:#292929}
+  #quick55 #mode11Top button{color:#eee;background:transparent}
+  #quick55 #mode11Top button[aria-pressed=true]{background:var(--volt);color:#111}
+  #quick55 #fitNote34Top{color:#151515;background:#f6f3ed}
+  #quick55 #addTop{margin:3px 0 0;background:var(--volt);color:#101010;font-size:19px;min-height:52px;padding:10px;opacity:1}
+  #quick55 #addTop:disabled{background:#41413f;color:#ddd}
+  #quick55 .try55{color:#f6f3ed}
+  .demonstrations{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,2vw,32px);padding:var(--section-space) var(--gutter);background:#111}
+  .demonstrations :is(#compare,#film,#xray){display:flex;flex-direction:column;justify-content:flex-start;align-items:stretch;padding:0;gap:24px;min-width:0;background:none;margin:0}
+  .demonstrations section>div:first-child{padding:0}
+  .demonstrations section>div:last-child{order:-1;width:100%; max-width:none;aspect-ratio:1;margin:0;border-radius:16px;overflow:hidden}
+  .demonstrations section video{width:100%;height:100%;object-fit:cover}
+  .demonstrations section h2{font-size:clamp(30px,2.6vw,41px);margin:16px 0 12px;line-height:1.05}
+  .demonstrations section p{font-size:clamp(16px,1.22vw,19px);line-height:1.55}
+  .demonstrations .tag{font-size:13px}
+  .demonstrations .tag:before{width:13px;height:16px}
+  main :is(#insideShoe,#exploded,#voices,#again34,#check,#trial32,#pair,#faq){padding-inline:var(--gutter);padding-block:var(--section-space);gap:clamp(36px,6vw,106px);grid-template-columns:repeat(2,minmax(0,1fr))}
+  main .moment .copy{padding-inline:5vw var(--gutter)}
+  main .moment .scene{min-height:clamp(480px,40vw,720px)}
+  main :is(.moment,#insideShoe,#exploded,#voices,#again34,#check,#trial32,#pair,#faq,#finish36) h2{font-size:clamp(38px,3.65vw,62px);line-height:1.07}
+  #pair .offers .pack7{width:88px;justify-self:center}
+  #pair .offers button{grid-template-columns:95px 1fr auto}
+  #pair .photo{align-self:start;position:sticky;top:24px}
+  #pair #packshot9{border-radius:18px}
+  #pair .quote37{flex-basis:calc(50% - 5px)}
+  #story .shot28,#voices .wall11,.moment .copy{min-width:0}
+  #story .shot28{border-radius:16px;overflow:hidden}
+  #voices .wall11 .bubble46{padding:28px}
+  #voices .wall11 article p{font-size:18px}
+  #voices .wall11 article h3{font-size:24px}
+  #finish36{overflow:hidden}
+}
+@media(min-width:851px) and (max-width:1130px){
+  :root{--gutter:3vw}
+  .storefront{grid-template-columns:1.12fr 1fr;gap:18px 26px}
+  #quick55 .offers{gap:7px}
+  #quick55 .offers strong{font-size:14px}
+  .hero .nav10,#mini10{gap:6px}
+  #pair .offers button{grid-template-columns:65px 1fr auto;gap:5px;padding-inline:6px}
+  #pair .offers .pack7{width:64px}
+  #pair .offers strong,#pair .offers b{font-size:15px}
+  main :is(#insideShoe,#exploded,#voices,#again34,#check,#trial32,#pair,#faq){gap:32px}
+}
+
+@media(min-width:851px) and (max-width:980px){
+  .hero .nav10 >button{width:30px;height:30px;font-size:18px}
+  .hero #mini10 button{width:4.4vw}
+  #insideShoe .moments button{padding-inline:6px;font-size:15px}
+  .demonstrations section h2{font-size:26px}
+  #quick55 .offers button:after{width:9px;height:9px;right:5px;top:7px}
+}
+@media(min-width:851px) and (max-height:800px){
+  .storefront .hero .visual{max-width:min(700px,72vh)}
+  .storefront{padding-block:22px;row-gap:14px}
+  .storefront .hero .copy{gap:10px}
+  .storefront .hero .copy h1{font-size:clamp(37px,3.3vw,48px)}
+  #quick55.copy{gap:8px}
+  #quick55 .offers .pack7{width:52px}
+  #quick55 .offers button{gap:3px}
+  #quick55 .offers .unit38{font-size:13px}
+  .hero .nav10{padding-top:10px}
+}
+
