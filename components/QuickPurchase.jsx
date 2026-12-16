@@ -149,8 +149,7 @@ export default function QuickPurchase() {
           >
             <path d={"M12 2 3 6v6q1 6 9 10 8-4 9-10V6zM8 12l3 3 5-6"} />
           </svg>
-          {"30 ימי ניסיון מהמסירה "}
-          <span>{"לתנאים ←"}</span>
+          {"30 ימי ניסיון מהמסירה"}
         </a>
       </div>
     </section>
