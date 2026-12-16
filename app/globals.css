@@ -2685,8 +2685,7 @@ a.cta.pick14 {
   background: #111;
 }
 
-nav #toggle24,
-#menu24 {
+nav #toggle24 {
   display: none;
 }
 @media (max-width: 850px) {
@@ -2734,20 +2733,6 @@ nav #toggle24,
     padding: 0 3px;
     border-radius: 20px;
     box-shadow: 0 0 0 2px #101010;
-  }
-  #menu24:not([hidden]) {
-    display: grid;
-    position: absolute;
-    top: 100%;
-    right: 0;
-    left: 0;
-    background: #101010;
-    padding: 0 22px 10px;
-    box-shadow: 0 14px 16px #0003;
-  }
-  #menu24 a {
-    padding: 16px 0;
-    border-top: 1px solid #ffffff26;
   }
   nav #toggle24[aria-expanded="true"] {
     color: var(--volt);

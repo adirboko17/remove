@@ -1,26 +1,9 @@
+import MobileMenu from "./MobileMenu";
+
 export default function Navigation() {
   return (
     <nav>
-      <button
-        id={"toggle24"}
-        aria-expanded={"false"}
-        aria-controls={"menu24"}
-        aria-label={"תפריט"}
-      >
-        <svg
-          viewBox={"0 0 24 24"}
-          fill={"none"}
-          stroke={"currentColor"}
-          strokeWidth={"1.8"}
-        >
-          <path d={"M2 5h20M2 12h20M2 19h14"} />
-        </svg>
-      </button>
-      <div id={"menu24"} hidden>
-        <a href={"#tech"}>{"איך זה עובד?"}</a>
-        <a href={"#pair"}>{"הרפידות"}</a>
-        <a href={"#faq"}>{"שאלות נפוצות"}</a>
-      </div>
+      <MobileMenu />
       <a href={"#"} aria-label={"ראשי"}>
         <svg
           xmlns={"http://www.w3.org/2000/svg"}
