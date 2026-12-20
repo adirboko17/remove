@@ -26,12 +26,10 @@ const reviews = [
   }
 ];
 
-const reviewPrefix = process.env.LOCAL_REVIEW_PREVIEW === "1" ? "" : "דגם דומה · ";
-
 function Rating({ rating, range }) {
   return <div className="reviewRating">
     {rating && <span className="stars11" dir="ltr" aria-label={rating + " מתוך 5"}>{"★".repeat(rating) + "☆".repeat(5-rating)}</span>}
-    {range && <small>{reviewPrefix}<bdi dir="ltr">{range}</bdi></small>}
+    {range && <small><bdi dir="ltr">{range}</bdi></small>}
   </div>;
 }
 
@@ -64,7 +62,7 @@ export default function Reviews() {
             </div>
             <div className="meta11">
               <span aria-hidden="true">{review.badge}</span>
-              <div><strong>מידות <bdi dir="ltr">{review.range}</bdi></strong><small>{reviewPrefix}<bdi dir="ltr">{review.date}</bdi></small></div>
+              <div><strong>מידות <bdi dir="ltr">{review.range}</bdi></strong><small><bdi dir="ltr">{review.date}</bdi></small></div>
               <b>{review.topic}</b>
             </div>
           </article>)}
