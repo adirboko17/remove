@@ -110,7 +110,8 @@
   .demonstrations{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,2vw,32px);padding:var(--section-space) var(--gutter);background:#111}
   .demonstrations :is(#compare,#film,#xray){display:flex;flex-direction:column;justify-content:flex-start;align-items:stretch;padding:0;gap:24px;min-width:0;background:none;margin:0}
   .demonstrations section>div:first-child{padding:0}
-  .demonstrations section>div:last-child{order:-1;width:100%; max-width:none;aspect-ratio:1;margin:0;border-radius:16px;overflow:hidden}
+  .demonstrations section:not(#xray)>div:last-child{order:-1;width:100%; max-width:none;aspect-ratio:1;margin:0;border-radius:16px;overflow:hidden}
+  #xray figure{border-radius:16px;overflow:hidden}
   .demonstrations section video{width:100%;height:100%;object-fit:cover}
   .demonstrations section h2{font-size:clamp(30px,2.6vw,41px);margin:16px 0 12px;line-height:1.05}
   .demonstrations section p{font-size:clamp(16px,1.22vw,19px);line-height:1.55}

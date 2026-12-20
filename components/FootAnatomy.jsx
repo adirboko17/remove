@@ -4,15 +4,16 @@ export default function FootAnatomy() {
       <div>
         <span className="tag" dir="ltr">02 / הדמיית הקשת</span>
         <h2>
-          למה דווקא
+          יש מקום אחד בנעל
           <br />
-          <em>באמצע?</em>
+          <em>שקל מאוד לפספס.</em>
         </h2>
         <p>
-          חשבו על הדקות במשמרת שבהן אתם פשוט עומדים במקום. שימו לב לרווח שמתחת לקשת כף הרגל בהדמיה. לשם מגיע הקימור הירוק, כדי לתת לקשת תמיכה גם בעמידה.
+          את הלחץ בעקב אתם מכירים. גם את התחושה בקדמת כף הרגל אחרי יום ארוך.
         </p>
+        <strong>אבל מה קורה ביניהם?</strong>
       </div>
-      <div>
+      <figure>
         <video
           id={"scan12"}
           autoPlay
@@ -24,6 +25,13 @@ export default function FootAnatomy() {
           poster={"/media/794c99d5163f.jpeg"}
           src={"/media/23fc06b09e69.mp4"}
         />
+      </figure>
+      <div className="archAnswer">
+        <strong>רואים את הרווח מתחת לקשת?</strong>
+        <p>
+          בדיוק לשם מגיע הקימור של <bdi>SHIFT 01</bdi>, כדי לתת לכף הרגל תמיכה גם כשאתם עומדים במקום.
+        </p>
+        <b>כי גם כשאתם עומדים, הרגליים שלכם עובדות.</b>
       </div>
     </section>
   );

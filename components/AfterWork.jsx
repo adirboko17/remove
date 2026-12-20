@@ -45,17 +45,30 @@ export default function AfterWork() {
           <p>לפני שמחפשים את הזוג הבא, תסתכלו רגע בתוך הנעל. אם הרפידה נשלפת בקלות, הוציאו אותה.</p>
           <p className={styles.question}>כמה ריפוד באמת יש שם?</p>
         </div>
-        <div className={styles.reveal}>
+        <div id="shift-01" className={styles.reveal}>
           <div className={styles.stage} dir="ltr">
             <span>SHIFT 01</span>
             <svg viewBox="0 0 500 281" role="img" aria-label="רפידת SHIFT 01 עם שתי כריות ריפוד אדומות בעקב ובקדמת כף הרגל">
               <use href="#unit7" />
             </svg>
           </div>
-          <h3>נעים להכיר, <bdi>SHIFT 01</bdi>.</h3>
-          <p>רפידה שנועדה לאנשים שמבלים שעות על הרגליים.</p>
-          <p>שתי כריות ריכוך בעקב ובקדמת כף הרגל, עם קימור לתמיכה בקשת.</p>
-          <strong>וכל זה בתוך הנעליים שאתם כבר אוהבים.</strong>
+          <h3>נעים להכיר, <bdi>SHIFT 01</bdi></h3>
+          <p>רפידה לימים ארוכים על הרגליים.</p>
+          <div className={styles.specs}>
+            <div>
+              <svg viewBox="0 0 48 30" aria-hidden="true">
+                <path d="M2 13q20 9 44 0M2 21q20 9 44 0M24 1v12m-5-5 5 5 5-5" />
+              </svg>
+              ריכוך בעקב<br />ובקדמת כף הרגל
+            </div>
+            <div>
+              <svg viewBox="0 0 48 30" aria-hidden="true">
+                <path d="M2 20C16 20 13 6 24 6S33 20 46 20M24 29V15m-5 5 5-5 5 5" />
+              </svg>
+              תמיכה בקשת<br />גם בעמידה
+            </div>
+          </div>
+          <strong>וכל זה בתוך הנעליים<br /><em>שאתם כבר אוהבים.</em></strong>
         </div>
       </section>
     </>

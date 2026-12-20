@@ -15,7 +15,40 @@
 .stage{position:relative;display:grid;place-items:center;aspect-ratio:2.15}
 .stage span{font:italic 1000 21cqw/1 Arial;letter-spacing:-.075em;color:transparent;-webkit-text-stroke:1px #1117;white-space:nowrap;position:absolute;top:4%}
 .stage svg{width:96%;position:absolute;transform:rotate(-12deg);filter:drop-shadow(-4px 14px 8px #272b014f)}
-.reveal h3{font-size:clamp(25px,2.5vw,44px);line-height:1.08;letter-spacing:-.04em;text-wrap:balance;margin-top:.7em}
+.reveal {text-align:center;scroll-margin-top:65px}
+.reveal h3 {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  font-size:min(6.2cqw,32px);
+  line-height:1.08;
+  letter-spacing:-.04em;
+  margin:7cqw 0 0;
+}
+.reveal h3 bdi {font:italic 1000 min(12cqw,64px)/1 Arial;letter-spacing:-.07em}
+.reveal p {font-size:min(5.1cqw,24px);margin:6px 0 0}
+.specs {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  margin:18px auto;
+  border-block:1px solid #1116;
+  padding:14px 0;
+  font:bold clamp(14px,4.6cqw,21px)/1.22 Arial;
+}
+.specs div + div {border-inline-start:1px solid #1116}
+.specs svg {
+  display:block;
+  margin:0 auto 7px;
+  width:39px;
+  stroke:#111;
+  stroke-width:2.8;
+  fill:none;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+.reveal strong {display:block;font-size:min(6.7cqw,34px);letter-spacing:-.04em;line-height:1.37}
+.reveal em {background:#111;color:#e6ff00;display:inline-block;padding:0 8px 2px;transform:rotate(-2deg)}
 .evening a{display:inline-flex;align-items:center;gap:1em;font-weight:700;color:#fff;background:#111;padding:.65em 1.2em;border-radius:60px;margin-top:1.3em;text-decoration:none}
 .evening a span{color:var(--volt);font:1.45em/1 Arial}
 
@@ -27,7 +60,7 @@
   align-items:center;
 }
 .habit mark,.evening mark {color:inherit;background:linear-gradient(transparent 63%,var(--volt) 63% 94%,transparent 94%)}
-.habit strong,.discovery strong,.evening strong {
+.habit strong,.evening strong {
   display:block;
   font-size:1.14em;
   line-height:1.28;
@@ -52,7 +85,7 @@
   .evening a{display:flex;justify-content:space-between}
 
   .moment,.reveal{padding:36px 6% 40px}
-  .reveal{padding-top:24px}
+  .reveal{padding-block:24px 30px}
   .discovery{grid-template-columns:1fr}
   .discovery h2{font-size:clamp(26px,7.4vw,40px)}
   .stage{max-width:500px;margin:auto;container-type:inline-size}
