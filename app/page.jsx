@@ -9,6 +9,7 @@ import ShiftStories from "../components/ShiftStories";
 import Comparison from "../components/Comparison";
 import Installation from "../components/Installation";
 import FootAnatomy from "../components/FootAnatomy";
+import PressurePoints from "../components/PressurePoints";
 import CushionZones from "../components/CushionZones";
 import Reviews from "../components/Reviews";
 import PreviousInsoles from "../components/PreviousInsoles";
@@ -38,6 +39,7 @@ export default function Home() {
         <AfterWork />
         <div className="demonstrations">
           <Comparison />
+          <PressurePoints />
           <FootAnatomy />
         </div>
         <CushionZones />
