@@ -165,8 +165,8 @@
 
 
 #voices .reviewRating {display:flex;align-items:center;gap:12px}
-#voices .reviewRating small, #mini37Top .reviewRating small {font:13px Arial;color:#65635e}
 #mini37Top .reviewRating small {color:#d5d3cf}
+#voices .reviewRating:empty {display:none}
 #voices .meta11 b {margin-inline-start:auto;font-size:13px;background:#e7e4dc;padding:6px 10px;border-radius:20px}
 #voices .reviewTrial {border-top:1px solid #c8c6be;padding-top:22px;margin-top:20px}
 #voices .reviewTrial strong {font-size:clamp(20px,1.7vw,26px);letter-spacing:-.03em}
