@@ -1,32 +1,49 @@
 import styles from "./AfterWork.module.css";
 
+export function Evening() {
+  return (
+    <section id="evening" className={styles.evening} aria-labelledby="evening-title">
+      <div>
+        <h2 id="evening-title">זוכרים איך הנעליים מרגישות <mark>בבוקר?</mark></h2>
+        <p>כשאתם יוצאים מהבית, הולכים לרכב, עולים במדרגות ומגיעים לעבודה בלי לחשוב אפילו לרגע על כפות הרגליים שלכם.</p>
+      </div>
+      <div>
+        <p className={styles.turn}>עכשיו תדמיינו שככה הייתם מרגישים גם בדרך הביתה.</p>
+        <p>שנשאר לכם כוח לצאת עם הילדים, לפגוש חברים או לקפוץ לסידורים שתכננתם.</p>
+        <strong>ושהדבר היחיד שקובע מה תעשו הערב הוא מה שמתחשק לכם לעשות.</strong>
+        <a href="#bundle26">לבחירת הרפידות שלי <span aria-hidden="true">←</span></a>
+      </div>
+    </section>
+  );
+}
+
 export default function AfterWork() {
   return (
     <>
-      <section id="after-work" aria-labelledby="after-title" className={styles.story}>
-        <div className={styles.photo}>
-          <img src="/media/home-1832-v3.webp" width="1254" height="1254" loading="lazy"
-            alt="ילד אוחז בכדור בשתי ידיים ומחכה לתשובה מאבא שעל הספה" />
-          <time dateTime="18:32" dir="ltr">18:32</time>
+      <section id="after-work" className={styles.habit} aria-labelledby="habit-title">
+        <div>
+          <h2 id="habit-title">באיזשהו שלב פשוט <mark>מתרגלים לזה.</mark></h2>
+          <ol className={styles.hours}>
+            <li><time dir="ltr">14:17</time><span>כבר כואב לעמוד. מעבירים משקל מרגל לרגל.</span></li>
+            <li><time dir="ltr">16:30</time><span>מתפנה כיסא? אפילו שתי דקות בישיבה זה משהו.</span></li>
+            <li><time dir="ltr">18:00</time><span>מגיעים הביתה. עוד לפני שמניחים את התיק, הנעליים כבר בחוץ.</span></li>
+          </ol>
         </div>
-        <div className={styles.copy}>
-          <h2 id="after-title">״אבא, יוצאים לשחק?״</h2>
-          <p>״עוד חמש דקות, חיים שלי.״</p>
-          <p>גם אתמול אמרתי לו את זה.</p>
-          <p>כל המשמרת חשבתי על המשחק שלנו. הוא כבר עם הנעליים והכדור, ואני עוד על הספה, מנסה לשכנע את עצמי לקום.</p>
-          <strong>אחרי תשע שעות על הרגליים,<br />כל הגוף שלי גמור.</strong>
-          <p className={styles.summary}>את הסידורים דחיתי למחר. לחברים כתבתי ״בפעם הבאה״.</p>
-          <p>אבל לו? <b>ממש בא לי להגיד ״יאללה, בוא״.</b></p>
+        <div>
+          <strong>ובבוקר? עוד יום כזה.</strong>
+          <p>אחרי כמה משמרות כאלה קל לחשוב שככה זה כשעובדים על הרגליים.</p>
+          <p className={styles.question}>אבל רגע, מתי בפעם האחרונה ניסיתם לעשות משהו בנוגע לזה?</p>
         </div>
       </section>
       <section className={styles.discovery} id="discovery" aria-labelledby="discovery-title">
         <div className={styles.moment}>
-          <div className={styles.clock}><time dateTime="18:37" dir="ltr">18:37</time>חמש דקות אחר כך</div>
-          <h2 id="discovery-title">״אבא, עברו חמש דקות.״</h2>
-          <p>הוא צדק. קמתי מהספה ונעלתי נעל אחת. בשנייה הרגשתי משהו מקופל מתחת לעקב.</p>
-          <p>הכנסתי יד ליישר את הרפידה, והיא יצאה בשלמותה.</p>
-          <p>כבר שבוע אני מחפש נעליים חדשות, ופתאום, עם הרפידה ביד, חשבתי לעצמי…</p>
-          <strong>אם אני אוהב את הנעליים שלי,<br /> <em>למה לא להחליף רק אותה?</em></strong>
+          <h2 id="discovery-title">יכול להיות שכבר ניסיתם.</h2>
+          <p>אולי הוצאתם כמה מאות שקלים על נעליים שהיו ממש נוחות בחנות. אחרי שש שעות בעבודה, שוב אותו לחץ בעקבים.</p>
+          <div className={styles.shoe}>
+            <img src="/media/10d9eb172860.jpeg" alt="יד מרימה בעדינות את שפת הרפידה בצד העקב" loading="lazy" />
+          </div>
+          <p>לפני שמחפשים את הזוג הבא, תסתכלו רגע בתוך הנעל. אם הרפידה נשלפת בקלות, הוציאו אותה.</p>
+          <p className={styles.question}>כמה ריפוד באמת יש שם?</p>
         </div>
         <div className={styles.reveal}>
           <div className={styles.stage} dir="ltr">
@@ -35,9 +52,10 @@ export default function AfterWork() {
               <use href="#unit7" />
             </svg>
           </div>
-          <h3>עוד ריכוך בנעליים שכבר יש לכם.</h3>
-          <p>הרפידה בנעל שלכם נשלפת? <bdi>SHIFT 01</bdi> נכנסת במקומה. כרית אחת מרככת את המגע בעקב, השנייה מרפדת את קדמת כף הרגל, וביניהן קימור שתומך בקשת.</p>
-          <a href="#compare">מה ההבדל מרפידה שטוחה? <span aria-hidden="true">↓</span></a>
+          <h3>נעים להכיר, <bdi>SHIFT 01</bdi>.</h3>
+          <p>רפידה שנועדה לאנשים שמבלים שעות על הרגליים.</p>
+          <p>שתי כריות ריכוך בעקב ובקדמת כף הרגל, עם קימור לתמיכה בקשת.</p>
+          <strong>וכל זה בתוך הנעליים שאתם כבר אוהבים.</strong>
         </div>
       </section>
     </>

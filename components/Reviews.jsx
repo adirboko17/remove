@@ -70,6 +70,14 @@ export default function Reviews() {
           <p>יש לכם 30 יום מהמסירה לנסות בנעליים שלכם. כדי שתוכלו להחזיר את הרפידות, השאירו אותן שלמות, בלי לגזור.</p>
           <a href="#trial32">איך עובדים 30 ימי הניסיון? ←</a>
         </div>
+        <a className="trialPass" href="#trial32">
+          <span className="passDays"><b dir="ltr">30</b>ימי ניסיון</span>
+          <span className="passCopy">
+            <strong>עכשיו תורכם לנסות.</strong>
+            <span>יש לכם 30 יום מהמסירה. כדי שתוכלו להחזיר, נסו את הרפידות בלי לגזור.</span>
+            <span className="passLink">לפרטי הניסיון <span aria-hidden="true">←</span></span>
+          </span>
+        </a>
       </div>
     </section>
   );

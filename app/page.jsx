@@ -1,4 +1,4 @@
-import AfterWork from "../components/AfterWork";
+import AfterWork, { Evening } from "../components/AfterWork";
 import TrialBanner from "../components/TrialBanner";
 import SizePicker from "../components/SizePicker";
 import Navigation from "../components/Navigation";
@@ -6,7 +6,6 @@ import Hero from "../components/Hero";
 import QuickPurchase from "../components/QuickPurchase";
 import Benefits from "../components/Benefits";
 import ShiftStories from "../components/ShiftStories";
-import DayStories from "../components/DayStories";
 import Comparison from "../components/Comparison";
 import Installation from "../components/Installation";
 import FootAnatomy from "../components/FootAnatomy";
@@ -42,7 +41,7 @@ export default function Home() {
           <FootAnatomy />
         </div>
         <CushionZones />
-        <DayStories />
+        <Evening />
         <Reviews />
         <PreviousInsoles />
         <div className="fitGuide"><Installation /><FitCheck /></div>

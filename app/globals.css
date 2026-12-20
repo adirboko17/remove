@@ -3786,7 +3786,7 @@ html:has(#fit32[open]) {
     border-radius: 0;
   }
   #voices.editor {
-    padding-bottom: 0;
+    padding-bottom: 24px;
   }
   #finish36 {
     display: block;
@@ -4301,7 +4301,7 @@ html:has(#fit32[open]) {
     width: 86%;
   }
   #voices .nav12 {
-    margin-left: 5%;
+    display: none;
   }
   #voices .wall11 .bubble46 {
     padding: 18px 16px;

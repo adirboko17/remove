@@ -20,11 +20,9 @@ export default function FinalOffer() {
         <b dir={"ltr"}>{"RE:MOVE   /   01"}</b>
       </div>
       <div className={"end36"}>
-        <span className="tag" dir="ltr">19:12 / AFTER WORK</span>
-        <h2>למי בא לכם להגיד<br /><em>״יאללה, בוא״?</em></h2>
-        <p>לילד שמחכה עם הכדור? לחבר שכתב ״קפה?״</p>
-        <p>אחרי תשע שעות על הרגליים, כמה טוב לבקש עוד חמש דקות כי כיף לכם יחד.</p>
-        <p className="offer36">נסו את <bdi>SHIFT 01</bdi> בנעליים שאתם אוהבים. יש לכם 30 יום לגלות איך הריכוך בעקב ובקדמת כף הרגל מרגיש גם בסוף משמרת.</p>
+        <span className="tag" dir="ltr">RE:MOVE / SHIFT 01</span>
+        <h2>איך הנעליים שלכם<br /><em>בסוף היום?</em></h2>
+        <p>אם הן נוחות בבוקר אבל לקראת סוף המשמרת חסר לכם ריכוך, נסו את <bdi>SHIFT 01</bdi> בזוג שאתם כבר אוהבים.</p>
         <a id="order36" href="#bundle26">
           <b id="offerLabel36">לבחירת חבילה · מ־179 ₪</b>
           <span aria-hidden="true">←</span>

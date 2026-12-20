@@ -12,7 +12,6 @@ export default function ProductPurchase() {
       <div className={"copy"} id={"bundle26"}>
         <span className={"eyebrow"}>{"08 / SHIFT 01"}</span>
         <h2>נעלי עבודה בבוקר.<br /><mark>סניקרס בערב.</mark></h2>
-        <p className="bundleStory">זוכרים את ה״אבא, יוצאים לשחק?״ כשיש רפידות גם בסניקרס, נשאר רק לנעול אותן ולענות ״יאללה, בוא״.</p>
         <div id={"fitNote34"} role={"status"} hidden />
         <svg
           width={"0"}

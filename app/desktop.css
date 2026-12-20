@@ -88,7 +88,6 @@
   #quick55 .offers .popular8{z-index:1}
   #quick55 .offers button:after{position:absolute;content:"";top:9px;right:9px;width:12px;height:12px;border-radius:50%;border:1px solid #888}
   #quick55 .offers button[aria-pressed=true]:after{background:#111;box-shadow:inset 0 0 0 3px var(--volt);border-color:#111}
-  #insideShoe .bridge28{align-self:start}
   main #insideShoe{row-gap:24px}
   .demonstrations #film .fit13{border-radius:16px}
   .demonstrations section > div:first-child{min-height:0;width:100%}
@@ -117,10 +116,10 @@
   .demonstrations section p{font-size:clamp(16px,1.22vw,19px);line-height:1.55}
   .demonstrations .tag{font-size:13px}
   .demonstrations .tag:before{width:13px;height:16px}
-  main :is(#insideShoe,#exploded,#voices,#again34,#check,#trial32,#pair,#faq){padding-inline:var(--gutter);padding-block:var(--section-space);gap:clamp(36px,6vw,106px);grid-template-columns:repeat(2,minmax(0,1fr))}
+  main :is(#exploded,#voices,#again34,#check,#trial32,#pair,#faq){padding-inline:var(--gutter);padding-block:var(--section-space);gap:clamp(36px,6vw,106px);grid-template-columns:repeat(2,minmax(0,1fr))}
   main .moment .copy{padding-inline:5vw var(--gutter)}
   main .moment .scene{min-height:clamp(480px,40vw,720px)}
-  main :is(.moment,#insideShoe,#exploded,#voices,#again34,#check,#trial32,#pair,#faq,#finish36) h2{font-size:clamp(38px,3.65vw,62px);line-height:1.07}
+  main :is(.moment,#exploded,#voices,#again34,#check,#trial32,#pair,#faq,#finish36) h2{font-size:clamp(38px,3.65vw,62px);line-height:1.07}
   #pair .offers .pack7{width:88px;justify-self:center}
   #pair .offers button{grid-template-columns:95px 1fr auto}
   #pair .photo{align-self:start;position:sticky;top:24px}
@@ -142,13 +141,12 @@
   #pair .offers button{grid-template-columns:65px 1fr auto;gap:5px;padding-inline:6px}
   #pair .offers .pack7{width:64px}
   #pair .offers strong,#pair .offers b{font-size:15px}
-  main :is(#insideShoe,#exploded,#voices,#again34,#check,#trial32,#pair,#faq){gap:32px}
+  main :is(#exploded,#voices,#again34,#check,#trial32,#pair,#faq){gap:32px}
 }
 
 @media(min-width:851px) and (max-width:980px){
   .hero .nav10 >button{width:30px;height:30px;font-size:18px}
   .hero #mini10 button{width:4.4vw}
-  #insideShoe .moments button{padding-inline:6px;font-size:15px}
   .demonstrations section h2{font-size:26px}
   #quick55 .offers button:after{width:9px;height:9px;right:5px;top:7px}
 }
@@ -179,6 +177,34 @@
 #voices .wall11 .reviewRating { justify-content: space-between; }
 #voices .reviewTrial {padding-bottom:24px}
 #voices .reviewTrial a {text-decoration:none;border-bottom:2px solid currentColor;padding-block:5px}
+.trialPass {display:none}
+@media(max-width:850px){
+  #voices .reviewTrial {display:none}
+  #voices .trialPass {
+    --stub:clamp(76px,23vw,116px);
+    display:grid;
+    grid-template-columns:var(--stub) 1fr;
+    margin:24px 0 0 5%;
+    border-radius:18px;
+    background:#151515;
+    color:#fffefa;
+    text-decoration:none;
+    overflow:hidden;
+    mask:radial-gradient(circle 8px at right var(--stub) top 0,transparent 95%,black) top/100% 51% no-repeat,
+         radial-gradient(circle 8px at right var(--stub) bottom 0,transparent 95%,black) bottom/100% 51% no-repeat;
+  }
+  .trialPass:focus-visible {outline:3px solid #111;outline-offset:4px}
+  .passDays {
+    display:flex;flex-direction:column;justify-content:center;align-items:center;
+    background:var(--volt);color:#111;font:bold clamp(15px,4vw,19px) Arial;
+    border-left:2px dashed #161616;
+  }
+  .passDays b {font:italic 1000 clamp(46px,14vw,72px)/1 Arial;letter-spacing:-.095em;padding-right:.1em}
+  .passCopy {display:grid;gap:7px;padding:20px clamp(14px,4vw,22px);font:clamp(15px,4vw,17px)/1.4 Arial;color:#e8e6df;text-wrap:pretty}
+  .passCopy strong {color:white;font:bold clamp(18px,5.15vw,24px)/1.15 Arial;letter-spacing:-.035em}
+  .passLink {display:flex;align-items:center;gap:10px;color:var(--volt);font-weight:bold;margin-top:4px}
+  .passLink span {font:24px/1 Arial}
+}
 
 #again34 .choose34 { margin-top: 1.15em; }
 #again34 .choose34 strong { font-size: 1.12em; letter-spacing: -.025em; }
@@ -241,7 +267,6 @@
   #trial32 h3 {font-size:20px;text-wrap:balance}
 }
 
-#bundle26 .bundleStory {font-size:clamp(17px,1.36vw,21px);line-height:1.48;margin:0 0 12px;text-wrap:pretty}
 #bundle26 h2 mark {background:linear-gradient(transparent 65%,var(--volt) 65% 94%,transparent 94%);color:inherit}
 .offers button small {line-height:1.36}
 .offers button:nth-child(2) small {font-weight:500}
